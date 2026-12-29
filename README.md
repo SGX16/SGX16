@@ -12,7 +12,7 @@
 ## 三个值得先看的项目
 
 **[研知 408](https://github.com/SGX16/yanzhi-408)**　·　FastAPI、BM25、BGE、RRF  
-我用 20 道自编题比较本地笔记检索方法。混合检索有 19 道在前五条中命中，但页面只展示四条。[看第 5 名的排查过程](https://github.com/SGX16/SGX16/blob/main/notes/retrieval.md)
+我用 20 道自编题比较本地笔记检索方法。混合检索有 19 道首位命中，20 道都在前五条中命中。另用一组口语化问题排查页面只展示四条时的漏检。[看第 5 名的排查过程](https://github.com/SGX16/SGX16/blob/main/notes/retrieval.md)
 
 **[CenterPoint 点云检测](https://github.com/SGX16/centerpoint-kitti-ros2)**　·　ROS 2、ONNX Runtime  
 在 CPU 上回放 30 帧 KITTI Raw 点云，逐帧核对预测框和标注，比较置信度阈值变化对漏检的影响。[看第 138 帧](https://github.com/SGX16/SGX16/blob/main/notes/lidar.md)
