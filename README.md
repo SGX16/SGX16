@@ -25,11 +25,12 @@
 | 方向 | 项目源码 |
 | --- | --- |
 | AI 应用 | [图像、语音与多轮对话的皮肤健康科普助手](https://github.com/SGX16/skin-health-agent) |
+| 图像分类 | [从感知机到 MNIST](https://github.com/SGX16/mnist-mlp-labs) · [CIFAR-10 与 Grad-CAM](https://github.com/SGX16/cifar10-cnn-visualization) |
 | 建模与仿真 | [药材烘干模型](https://github.com/SGX16/cumorcm-2026-a/tree/main/solution) · [测向定位与路径规划](https://github.com/SGX16/bearing-path-sim) · [MATLAB 智能控制](https://github.com/SGX16/intelligent-control-matlab) |
-| 机器学习 | [混凝土坍落度预测](https://github.com/SGX16/slump-regression) |
-| 系统与硬件 | [八位 ReLU 与串口测试](https://github.com/SGX16/relu8-verilog) |
-| 游戏与测试 | [《明日停课》双路门锁的 20 项检查](https://github.com/SGX16/campus-door-tests) |
-| 建模与交互 | [Blender 旗山校园沙盘](https://github.com/SGX16/fzu-campus-blender) · [《发条》交互原型](https://github.com/SGX16/windup-interaction) |
+| 机器学习 | [混凝土坍落度预测](https://github.com/SGX16/slump-regression) · [发电功率回归](https://github.com/SGX16/power-plant-regression) · [手写 ID3 分类树](https://github.com/SGX16/id3-categorical-tree) |
+| 系统与硬件 | [Linux 进程通信](https://github.com/SGX16/linux-ipc-labs) · [Hadoop、Hive 与 Spark](https://github.com/SGX16/hadoop-spark-labs) · [八位 ReLU 与串口测试](https://github.com/SGX16/relu8-verilog) |
+| 游戏与测试 | [《明日停课》校园解谜模组](https://github.com/SGX16/night36-campus) · [《明日停课》双路门锁的 20 项检查](https://github.com/SGX16/campus-door-tests) |
+| 建模与交互 | [Blender 旗山校园沙盘](https://github.com/SGX16/fzu-campus-blender) · [步步安助行器建模](https://github.com/SGX16/bubuan-blender) · [《发条》交互原型](https://github.com/SGX16/windup-interaction) |
 
 <p>
   <a href="https://github.com/SGX16/fzu-campus-blender"><img width="49%" src="https://raw.githubusercontent.com/SGX16/fzu-campus-blender/main/docs/main.png" alt="旗山校区生活区沙盘渲染图"></a>
