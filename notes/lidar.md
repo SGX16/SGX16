@@ -36,4 +36,4 @@
 
 这些结果只描述这一段数据的漏检情况。预测框覆盖全场，标注覆盖范围不同，未配对的预测框不能直接全部算作误检。
 
-数据来自 [KITTI Tracking](https://www.cvlibs.net/datasets/kitti/eval_tracking.php) 序列 0005。图为课程实验的鸟瞰可视化。
+数据来自 [KITTI Raw](https://www.cvlibs.net/datasets/kitti/raw_data.php?type=city) 的 `2011_09_26_drive_0005_sync`。鸟瞰图叠加了模型预测和匹配结果，遵循 [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)。A. Geiger, P. Lenz, C. Stiller, R. Urtasun, *Vision meets Robotics: The KITTI Dataset*, IJRR 2013。

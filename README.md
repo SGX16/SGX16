@@ -1,34 +1,40 @@
 # 你好，我是 SGX16
 
-福州大学 · 人工智能本科 · 2028 届
+福州大学 · 人工智能本科 · 2028 届　｜　关注 AI 应用开发、模型评测和软件测试
 
-我在做多模态应用和本地检索，也用 ROS 2 跑过激光雷达目标检测。我喜欢从一个具体的错误往回查。比如，搜索明明找到了正确笔记，为什么用户却看不到？同一辆车连续出现三帧，为什么偏偏漏掉中间那一帧？
+我喜欢从一次失败的预测开始排查。比如，检索已经找到了正确笔记，为什么页面上看不到？同一辆车连续出现三帧，为什么偏偏漏掉中间那一帧？
 
 <p>
-  <a href="https://github.com/SGX16/SGX16/blob/main/notes/retrieval.md"><img width="49%" src="https://raw.githubusercontent.com/SGX16/SGX16/main/assets/study-408.png" alt="研知 408 本地学习助手，点击查看检索实验"></a>
-  <a href="https://github.com/SGX16/SGX16/blob/main/notes/lidar.md"><img width="49%" src="https://raw.githubusercontent.com/SGX16/SGX16/main/assets/frame-138.png" alt="KITTI 第 138 帧，红框是漏检车辆，点击查看排查记录"></a>
+  <a href="https://github.com/SGX16/yanzhi-408"><img width="49%" src="https://raw.githubusercontent.com/SGX16/SGX16/main/assets/study-408.png" alt="研知 408 本地学习助手，点击查看源码"></a>
+  <a href="https://github.com/SGX16/centerpoint-kitti-ros2"><img width="49%" src="https://raw.githubusercontent.com/SGX16/SGX16/main/assets/frame-138.png" alt="KITTI Raw 第 138 帧，红框是漏检车辆，点击查看源码"></a>
 </p>
 
-**[研知 408 · 第五名为什么看不见？](https://github.com/SGX16/SGX16/blob/main/notes/retrieval.md)**　·　**[点云检测 · 第 138 帧漏了哪辆车？](https://github.com/SGX16/SGX16/blob/main/notes/lidar.md)**
+## 三个值得先看的项目
 
-## 可以直接看代码的项目
+**[研知 408](https://github.com/SGX16/yanzhi-408)**　·　FastAPI、BM25、BGE、RRF  
+我用 20 道自编题比较本地笔记检索方法。混合检索有 19 道在前五条中命中，但页面只展示四条。[看第 5 名的排查过程](https://github.com/SGX16/SGX16/blob/main/notes/retrieval.md)
 
-**[皮肤健康科普助手](https://github.com/SGX16/skin-health-agent)**　·　[多轮对话代码](https://github.com/SGX16/skin-health-agent/blob/master/app.py)
+**[CenterPoint 点云检测](https://github.com/SGX16/centerpoint-kitti-ros2)**　·　ROS 2、ONNX Runtime  
+在 CPU 上回放 30 帧 KITTI Raw 点云，逐帧核对预测框和标注，比较置信度阈值变化对漏检的影响。[看第 138 帧](https://github.com/SGX16/SGX16/blob/main/notes/lidar.md)
 
-用 Gradio 把图片、语音和文字接到同一个对话界面。FunASR 先转写中文语音，Qwen3-VL 再结合图片回答。纯文字追问沿用上一张图，换图后只保留新图和历史文字。这样能限制显存占用，也意味着模型无法直接比较两张原图。仅作科普演示。
+**[多模态情感预测](https://github.com/SGX16/mosi-gated-fusion)**　·　PyTorch、CMU-MOSI  
+用三组随机种子对照十种配置。门控融合比三路等权融合的平均绝对误差低约 10.5%，但仍略高于纯文本模型。[看消融结果](https://github.com/SGX16/SGX16/blob/main/notes/experiments.md#mosi)
 
-**[药材烘干模型](https://github.com/SGX16/cumorcm-2026-a/tree/main/solution)**　·　[求解器](https://github.com/SGX16/cumorcm-2026-a/blob/main/solution/solver.py) · [验证脚本](https://github.com/SGX16/cumorcm-2026-a/blob/main/solution/verify.py)
+## 更多实践
 
-药材失水时，半径也在缩小。忽略这个变化，会怎样影响预计烘干时间？在数模竞赛中，我参与建立温度与水分变化的耦合模型，负责论文撰写和部分计算代码。链接里整理了这道题的公开解法与图表。
-
-## 实验与作品
-
-| 方向 | 实践记录 |
+| 方向 | 项目源码 |
 | --- | --- |
-| 多模态学习 | [增加音频和视觉信息后，情感预测更准了吗？](https://github.com/SGX16/SGX16/blob/main/notes/experiments.md#mosi) |
-| 游戏测试 | [《明日停课》双路门锁：16 种组合，放错了还能重试吗？](https://github.com/SGX16/SGX16/blob/main/notes/door.md) |
-| 回归与控制 | [混凝土坍落度预测、PID 参数优化](https://github.com/SGX16/SGX16/blob/main/notes/experiments.md#models) |
-| 数据与系统 | [Hadoop、Spark、Linux 进程通信和餐饮多智能体工作流](https://github.com/SGX16/SGX16/blob/main/notes/experiments.md#systems) |
+| AI 应用 | [图像、语音与多轮对话的皮肤健康科普助手](https://github.com/SGX16/skin-health-agent) |
+| 建模与仿真 | [药材烘干模型](https://github.com/SGX16/cumorcm-2026-a/tree/main/solution) · [测向定位与路径规划](https://github.com/SGX16/bearing-path-sim) · [MATLAB 智能控制](https://github.com/SGX16/intelligent-control-matlab) |
+| 机器学习 | [混凝土坍落度预测](https://github.com/SGX16/slump-regression) |
+| 系统与硬件 | [八位 ReLU 与串口测试](https://github.com/SGX16/relu8-verilog) |
+| 游戏与测试 | [《明日停课》双路门锁的 20 项检查](https://github.com/SGX16/campus-door-tests) |
+| 建模与交互 | [Blender 旗山校园沙盘](https://github.com/SGX16/fzu-campus-blender) · [《发条》交互原型](https://github.com/SGX16/windup-interaction) |
+
+<p>
+  <a href="https://github.com/SGX16/fzu-campus-blender"><img width="49%" src="https://raw.githubusercontent.com/SGX16/fzu-campus-blender/main/docs/main.png" alt="旗山校区生活区沙盘渲染图"></a>
+  <a href="https://github.com/SGX16/windup-interaction"><img width="49%" src="https://raw.githubusercontent.com/SGX16/windup-interaction/main/preview.png" alt="发条，写下一件事后拖动齿轮"></a>
+</p>
 
 **全国大学生数学建模竞赛**　2026 年 A 题「药材的烘干问题」赛区一等奖 · 2025 年 B 题「碳化硅外延层厚度的确定」赛区二等奖
 
